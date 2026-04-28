@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>BUS RESERVATION SYSTEM</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🚌 <span>AASHIYANA</span></div>
+    <div class="actions">
+      <input id="phoneSearch" placeholder="Enter phone to view bookings" />
+      <button id="btnSearchBookings" class="btn small">My Bookings</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-card">
+      <h2>Find Trips</h2>
+      <div class="row">
+        <input id="src" placeholder="Source (e.g., Patna)" />
+        <input id="dst" placeholder="Destination (e.g., Delhi)" />
+        <input id="date" type="date" />
+        <button id="searchBtn" class="btn">Search</button>
+      </div>
+    </section>
+
+    <section id="trips" class="trips-grid"></section>
+  </main>
+
+  <!-- seat modal -->
+  <div id="seatModal" class="modal hidden">
+    <div class="modal-card">
+      <button id="closeSeat" class="close">✕</button>
+      <h3 id="seatMeta"></h3>
+      <div id="seatGrid" class="seat-grid"></div>
+      <div class="book-row">
+        <input id="passenger" placeholder="Passenger name" />
+        <input id="phone" placeholder="Phone (to view booking later)" />
+        <input id="seatSelected" readonly placeholder="Seat" />
+        <button id="confirmBook" class="btn">Confirm Booking</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- my bookings panel -->
+  <div id="bookPanel" class="panel hidden">
+    <button id="closePanel" class="close">✕</button>
+    <h3>Your Bookings</h3>
+    <div id="myBookings"></div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

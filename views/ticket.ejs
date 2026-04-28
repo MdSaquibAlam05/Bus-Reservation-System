@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Ticket <%= booking.pnr %></title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 30px; }
+    .ticket { border: 2px dashed #333; padding: 20px; width: 600px; margin: 0 auto; }
+    .row { display:flex; justify-content:space-between; margin-bottom:8px; }
+    .h1 { font-size:20px; font-weight:700; margin-bottom:12px; }
+    @media print { button{display:none} }
+  </style>
+</head>
+<body>
+  <div class="ticket">
+    <div class="h1">BusReserve — E-Ticket</div>
+    <div class="row"><strong>PNR:</strong><span><%= booking.pnr %></span></div>
+    <div class="row"><strong>Passenger:</strong><span><%= booking.passenger_name %></span></div>
+    <div class="row"><strong>Route:</strong><span><%= booking.source %> → <%= booking.destination %></span></div>
+    <div class="row"><strong>Date & Time:</strong><span><%= booking.travel_date %> · <%= booking.departure_time %></span></div>
+    <div class="row"><strong>Bus:</strong><span><%= booking.bus_name %> (<%= booking.bus_number %>)</span></div>
+    <div class="row"><strong>Seat:</strong><span><%= booking.seat_no %></span></div>
+    <div class="row"><strong>Fare:</strong><span>₹<%= booking.price %></span></div>
+    <div style="text-align:center; margin-top:12px;">
+      <button onclick="window.print()">Print Ticket</button>
+    </div>
+  </div>
+</body>
+</html>

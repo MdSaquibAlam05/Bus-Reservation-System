@@ -8,22 +8,27 @@ body{
   color: #e6eef8;
   min-height:100vh;
   -webkit-font-smoothing:antialiased;
+  background: url("https://images.stockcake.com/public/3/1/7/31738e8e-8acb-4cdc-b695-ca2d53b4b5c6/midnight-bus-journey-stockcake.jpg") no-repeat center center/ cover;
+  opacity: 1;
+  
 }
 
 /* top bar */
 .topbar{display:flex; justify-content:space-between; align-items:center; padding:18px 40px; position:sticky; top:0; z-index:50;
   background: linear-gradient(0deg, rgba(8,12,20,0.35), rgba(8,12,20,0.1)); backdrop-filter: blur(6px); border-bottom:1px solid rgba(255,255,255,0.03);
 }
-.brand{font-weight:700; font-size:20px; display:flex; gap:8px; align-items:center}
-.brand span{color:var(--accent); text-shadow: 0 4px 18px rgba(14,165,233,0.12)}
+.brand{font-weight:900; font-size:30px; display:flex; gap:8px; align-items:center}
+.brand span{color:rgb(57, 13, 235); text-shadow: 0 4px 18px rgba(14,165,233,0.12)}
 .actions input{padding:8px 10px; border-radius:8px; border:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.03); color:inherit}
 .actions .btn{margin-left:8px}
 
 /* container */
-.container{max-width:1100px; margin:34px auto; padding:0 20px}
+.container{
+  max-width:1100px; margin:34px auto; padding:0 20px;
+}
 
 /* search card */
-.search-card{background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01)); border-radius:14px; padding:18px; box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+.search-card{background: linear-gradient(135deg, rgba(17, 38, 229, 0.03), rgba(255,255,255,0.01)); border-radius:14px; padding:18px; box-shadow: 0 6px 30px rgba(2,6,23,0.6);
   border:1px solid rgba(255,255,255,0.03); margin-bottom:18px; transform: perspective(800px) translateZ(0); transition: transform .35s ease;}
 .search-card:hover{ transform: perspective(900px) translateY(-6px) rotateX(1deg) }
 
@@ -36,7 +41,7 @@ body{
 /* trips grid */
 .trips-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px}
 .trip-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px; padding:14px; position:relative; overflow:visible; border:1px solid rgba(255,255,255,0.03)}
-.trip-card .meta{font-size:13px; color:var(--muted)}
+.trip-card .meta{font-weight: 400; font-size:13px; color:var(--muted)}
 .trip-card .price{position:absolute; right:12px; top:12px; background:rgba(255,255,255,0.03); padding:8px 10px; border-radius:10px; font-weight:700; color:#dff1ff; transform: translateZ(0); transition: transform .18s}
 .trip-card:hover .price{ transform: translateY(-6px) scale(1.04) }
 
